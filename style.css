@@ -15,9 +15,9 @@ header { display: flex; justify-content: space-between; align-items: center; fle
 .brand { font-weight: 700; font-size: 2rem; color: var(--ink); text-decoration: none; }
 /* the star is a cut-out PNG (no background box); a soft shadow lifts it off the page */
 .brand img { height: 84px; width: auto; vertical-align: middle; margin-right: 10px; }
-.star-link { display: block; width: 260px; margin: 0 auto 8px; transition: transform .15s; }
+.star-link { display: block; width: 260px; max-width: 100%; margin: 0 auto 8px; transition: transform .15s; }
 .star-link:hover { transform: scale(1.04); }
-.star-link img { display: block; width: 260px; height: 260px; filter: drop-shadow(0 10px 16px rgba(90, 40, 80, .22)); }
+.star-link img { display: block; width: 100%; max-width: 260px; height: auto; aspect-ratio: 1; filter: drop-shadow(0 10px 16px rgba(90, 40, 80, .22)); }
 .langs button { border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 4px 10px; cursor: pointer; font: inherit; }
 h2, h3, .button, .brand { font-weight: 800; }
 html[data-lang="uk"] [data-set-lang="uk"], html[data-lang="de"] [data-set-lang="de"], html[data-lang="en"] [data-set-lang="en"] { background: var(--pink); color: #fff; border-color: var(--pink); }
