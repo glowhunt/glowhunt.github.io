@@ -48,7 +48,8 @@ a { color: var(--pink-dark); }
 .bubble b { color: #d4321f; }
 .bubble s { color: var(--soft); }
 .caption { text-align: center; color: var(--soft); font-size: .8rem; margin: 10px auto 0; max-width: 300px; text-wrap: balance; }
-.caption b { display: block; color: var(--text, #2b2233); font-size: .85rem; }
+.caption br { display: none; }
+.caption b { display: block; margin-bottom: 2px; color: var(--text, #2b2233); font-size: .85rem; }
 
 /* categories */
 .chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 28px 0 0; padding: 0; list-style: none; }
