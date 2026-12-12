@@ -79,5 +79,5 @@ html[data-lang="uk"] [data-l="uk"], html[data-lang="de"] [data-l="de"], html[dat
   h1 { font-size: 1.9rem; }
 }
 
-.beta { background: #fff4d6; border: 1px solid #f0c75e; border-radius: 12px; padding: 10px 16px; margin: 8px 0 0; text-align: center; font-size: .95rem; }
+.beta { margin: 14px 0 0; text-align: center; font-size: .8rem; color: #8a8a8a; }
 
